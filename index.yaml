@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  m25-petclinic:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-05-18T12:01:43.9013312+05:30"
+    description: A Helm chart for Kubernetes
+    digest: 604c1de0ac3566203a8fab7d83ac088dc553e9f1a23f3299b1c1f3433f20e23b
+    name: m25-petclinic
+    type: application
+    urls:
+    - m25-petclinic-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-05-18T12:01:43.8967948+05:30"
